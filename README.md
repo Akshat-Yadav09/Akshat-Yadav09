@@ -13,7 +13,7 @@
 
  Passionate about Indie Games, Game Development & Interactive Systems  
 
- Speedcubing enthusiast, escape room strategist, and Geometry Dash grinder  
+ Speedcubing enthusiast, escape room strategist, Geometry Dash grinder, Photographer  
 
  Unity 2D
 
